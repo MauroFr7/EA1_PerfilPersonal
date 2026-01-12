@@ -1,4 +1,4 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
+import { IonContent, IonHeader, IonList, IonPage, IonText, IonTitle, IonToolbar } from '@ionic/react';
 import ExploreContainer from '../components/ExploreContainer';
 import './Home.css';
 
@@ -7,15 +7,38 @@ const Home: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Blank</IonTitle>
+          <IonTitle>Perfil</IonTitle>
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Blank</IonTitle>
-          </IonToolbar>
-        </IonHeader>
+        <div id="container">
+      <h1>Mi perfil</h1>
+      <div className="miniContainer">
+        <IonText>
+      <strong>Nombre:</strong> Mauro Félix
+        </IonText>
+      </div>
+      <div className="miniContainer">
+      <IonText>
+      <strong>Grupo:</strong> 6toC
+      </IonText>
+      </div>
+      <div className="miniContainer">
+      <IonText>
+      <strong>Materia:</strong> DAMM
+      </IonText>
+      </div>
+      <div className="miniContainer">
+      <IonText>
+      <strong>Correo:</strong> 19067@portalcedi.edu.mx
+      </IonText>
+      </div>
+      <div className="miniContainer">
+      <IonText>
+      <strong>Descripcion:</strong> Esta es una breve descripcion acerca de mi perfil.
+      </IonText>
+      </div>
+    </div>
         <ExploreContainer />
       </IonContent>
     </IonPage>
